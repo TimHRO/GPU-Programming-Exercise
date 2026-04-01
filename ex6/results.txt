@@ -1,0 +1,19 @@
+exscan reference: 
+exscan reference: 4.4, 4.3, 4.4, 4.4, 4.3, 4.3, 4.1, 4.3
+exscan reference: 4.3, 4.4, 4.1, 4.3, 4.4, 4.4, 4.3, 4.4
+exscan reference: 3.2, 3.2, 3.2, 3.1, 3.1, 3.2, 3.1, 0.000379
+exscan reference: 3.1e-05, 3.2e-05, 3.6e-05, 3.2e-05, 0.000379, 0.002513, 0.023839
+exscan converted to inscan: 3.6e-05, 3.7e-05, 3.6e-05, 3.7e-05, 0.00047, 0.003932, 0.038527
+exscan modified to inscan: 3.1e-05, 3.1e-05, 3.1e-05, 3.2e-05, 0.000377, 0.002512, 0.023839
+CUDA assemble performance: 0.123553, 0.118006, 0.113955, 0.11295, 0.122889, 0.118295, 0.112288
+CUDA assemble performance: 8.4e-05, 7.9e-05, 8.7e-05
+CUDA assemble performance: 8.1e-05, 7.4e-05, 9.6e-05, 0.0002, 0.00017, 0.000442, 0.000569
+CUDA assemble performance: 7.9e-05, 7.8e-05, 9e-05, 0.000229, 0.000173, 0.000422, 0.000562
+CUDA assemble performance: 8.1e-05, 7.8e-05, 8.8e-05, 0.000169, 0.000254, 0.000422, 0.001136
+CUDA cg-solver performance: 8.1e-05, 7.5e-05, 8.7e-05, 0.00017, 0.000262, 0.000418, 0.001146
+CUDA cg-solver performance: 0.005135, 0.009456, 0.012283, 0.078408, 0.021703, 0.235046, 0.830048
+CUDA cg-solver performance: 0.001059, 0.006653, 0.014315, 0.043555, 0.100216, 0.332466, 1.21304
+CUDA cg-solver performance: 2e-06, 3e-06, 3e-06, 3e-06, 3e-06, 3e-06, 4e-06
+CUDA cg-solver performance: 3e-06, 2e-06, 3e-06, 3e-06, 3e-06, 4e-06, 3e-06
+CUDA cg-solver performance: 0.001042, 0.006332, 0.012796, 0.037558, 0.086635, 0.29452, 1.05586
+CPU assemble performance: 0.000219, 0.00353, 0.021607, 0.069495, 0.143422, 0.387807, 1.56082

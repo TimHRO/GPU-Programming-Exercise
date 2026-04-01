@@ -1,0 +1,30 @@
+Convergence of cg-chatgpt: 267.0, 267.0, 267.0, 267.0, 267.0, 267.0
+Convergence of cg-chatgpt: 
+Convergence of cg-chatgpt: 267.0, 267.0, 267.0, 267.0, 267.0, 267.0
+Convergence of cg-chatgpt: 267.0, 267.0, 267.0, 267.0, 267.0, 267.0, 267.0, 267.0
+Convergence of cg-chatgpt: 267.0, 267.0, 267.0, 267.0, 267.0, 267.0, 267.0, 267.0
+Convergence of cg-chatgpt: 267.0, 267.0, 267.0, 267.0, 267.0, 267.0, 267.0, 267.0, 267.0, 267.0
+Convergence of cg-chatgpt: 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0
+Convergence of cg-cpu: 152.0, 152.0, 152.0, 152.0, 152.0, 152.0, 152.0, 152.0, 152.0, 152.0
+Convergence of cg-cpu: 12.0, 73.0, 152.0, 232.0, 315.0, 818.0, 1001.0
+Convergence of cg-cpu: 12.0, 73.0, 152.0, 232.0, 315.0, 818.0, 1001.0
+Convergence of cg-cpu: 11.0, 59.0, 120.0, 182.0, 245.0, 625.0, 1001.0
+Convergence of cg-Gpt: 212.0, 212.0, 212.0, 212.0, 212.0, 212.0, 212.0
+Convergence of cg-Gpt: 212.0, 122.0, 50.0, 212.0, 122.0, 50.0, 212.0, 122.0, 50.0, 212.0, 122.0, 50.0, 212.0, 122.0, 50.0, 212.0, 122.0, 50.0, 212.0, 122.0, 50.0
+Convergence of cg-Gpt: 
+Convergence of cg-Gpt: 
+Convergence of cg-Gpt: 
+Convergence of cg-Gpt: 
+Convergence of cg-Gpt: 
+Convergence of cg-Gpt: 
+Convergence of cg-Gpt: 13.0, 78.0, 156.0, 233.0, 317.0, 785.0
+Convergence of cg-Gpt: 13.0, 78.0, 156.0, 233.0, 317.0, 785.0
+Convergence of cg-Gpt: 13.0, 78.0, 156.0, 233.0, 317.0, 785.0, 958.0
+Convergence of cg-GPU: 11.0, 59.0, 120.0, 182.0, 245.0, 625.0, 752.0
+Convergence of cg-GPU: 0.000355, 0.01111, 0.052983, 0.146407, 0.305601, 4.305237, 7.325644
+Convergence of cg-GPU: 0.000137, 0.005242, 0.030557, 0.102681, 0.244812, 3.883336, 6.722735
+Convergence of cg-GPU: 0.105245, 0.101767, 0.100503, 0.191922, 0.120525, 0.330964, 0.4988
+Convergence of cg-GPU: 0.099702, 0.098073, 0.101007, 0.111441, 0.12247, 0.333827, 0.489589
+Convergence of cg-GPU: 0.0008, 0.003438, 0.010839, 0.01893, 0.033484, 0.242337, 0.394333
+Convergence of cg-GPU: 0.00011, 0.006116, 0.03046, 0.103057, 0.244752, 3.888287, 6.717742
+Convergence of cg-GPU: 0.000799, 0.003422, 0.010799, 0.018942, 0.033484, 0.242112, 0.394153
